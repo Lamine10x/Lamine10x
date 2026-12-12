@@ -15,10 +15,10 @@ text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:16px}
 <text class="l" style="animation-delay:.2s" x="24" y="68"><tspan class="p">$</tspan><tspan class="v"> whoami</tspan></text>
 <text class="l" style="animation-delay:.7s" x="24" y="96"><tspan class="k">name     </tspan><tspan class="d">: </tspan><tspan class="v">Lamine Touré</tspan></text>
 <text class="l" style="animation-delay:.9s" x="24" y="120"><tspan class="k">alias    </tspan><tspan class="d">: </tspan><tspan class="v">Lamine10x</tspan></text>
-<text class="l" style="animation-delay:1.1s" x="24" y="144"><tspan class="k">role     </tspan><tspan class="d">: </tspan><tspan class="v">Étudiant L3 Génie Logiciel · développeur</tspan></text>
-<text class="l" style="animation-delay:1.3s" x="24" y="168"><tspan class="k">focus    </tspan><tspan class="d">: </tspan><tspan class="v">jeux · homebrew console · mobile · web</tspan></text>
-<text class="l" style="animation-delay:1.5s" x="24" y="192"><tspan class="k">projects </tspan><tspan class="d">: </tspan><tspan class="v">JGL (3DS) · Hurbex Launcher (Windows)</tspan></text>
-<text class="l" style="animation-delay:1.7s" x="24" y="216"><tspan class="k">uptime   </tspan><tspan class="d">: </tspan><tspan class="v">surtout la nuit</tspan></text>
+<text class="l" style="animation-delay:1.1s" x="24" y="144"><tspan class="k">role     </tspan><tspan class="d">: </tspan><tspan class="v">Développeur logiciel · étudiant L3 Génie Logiciel</tspan></text>
+<text class="l" style="animation-delay:1.3s" x="24" y="168"><tspan class="k">focus    </tspan><tspan class="d">: </tspan><tspan class="v">web · mobile · systèmes (C/C++) · Odoo</tspan></text>
+<text class="l" style="animation-delay:1.5s" x="24" y="192"><tspan class="k">projects </tspan><tspan class="d">: </tspan><tspan class="v">JGL (VM Java en C) · Hurbex (C++)</tspan></text>
+<text class="l" style="animation-delay:1.7s" x="24" y="216"><tspan class="k">hobby    </tspan><tspan class="d">: </tspan><tspan class="v">gamer à mes heures</tspan></text>
 <text class="l" style="animation-delay:2.3s" x="24" y="256"><tspan class="p">$</tspan><tspan class="v"> cat motto.txt</tspan></text>
 <text class="l" style="animation-delay:2.8s" x="24" y="284"><tspan class="v">"Ce n'est pas qui je suis, c'est ce que je code qui me définit."</tspan></text>
 <text class="l" style="animation-delay:3.2s" x="24" y="312"><tspan class="p">$</tspan><tspan class="v cur"> _</tspan></text>
