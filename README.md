@@ -2,7 +2,7 @@
   <img src="./name-glitch.svg" height="90" alt="Lamine10x" />
 </h1>
 
-<p align="center"><samp>@lamine10x · développeur logiciel · gamer à mes heures</samp></p>
+<p align="center"><samp>@lamine10x · développeur logiciel · gamer à mes heures perdues...</samp></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=8A97A6&center=true&vCenter=true&width=520&lines=D%C3%A9veloppeur+logiciel+%C2%B7+L3+G%C3%A9nie+Logiciel;Du+C+bas+niveau+au+web+et+au+mobile.;Concevoir.+Coder.+Tester.+Am%C3%A9liorer.;Et+gamer+%C3%A0+mes+heures." alt="Accroche animée" />
