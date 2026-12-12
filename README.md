@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Gotham la nuit" />
+  <img src="./batman.gif" width="100%" alt="Batman sous la pluie" />
 </p>
 
 <p align="center">
