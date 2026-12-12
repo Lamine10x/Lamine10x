@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 110" width="640" height="110">
+<style>
+text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:64px;font-weight:700;letter-spacing:6px}
+.a{fill:#8a97a6;animation:ga 3.2s infinite steps(1)} .b{fill:#3b4a5c;animation:gb 3.2s infinite steps(1)} .m{fill:#e6ebf0}
+@keyframes ga{0%,88%,100%{transform:translate(0,0);opacity:0}90%{transform:translate(-4px,1px);opacity:.9}93%{transform:translate(3px,-2px);opacity:.9}96%{transform:translate(-2px,2px);opacity:.8}}
+@keyframes gb{0%,88%,100%{transform:translate(0,0);opacity:0}90%{transform:translate(4px,-1px);opacity:.9}93%{transform:translate(-3px,2px);opacity:.9}96%{transform:translate(2px,-2px);opacity:.8}}
+.c{animation:bl 1s infinite steps(1)} @keyframes bl{50%{opacity:0}}
+</style>
+<text class="b" x="320" y="75" text-anchor="middle">LAMINE10X</text>
+<text class="a" x="320" y="75" text-anchor="middle">LAMINE10X</text>
+<text class="m" x="320" y="75" text-anchor="middle">LAMINE10X</text>
+<rect class="c" x="508" y="86" width="26" height="5" fill="#8a97a6"/>
+</svg>
