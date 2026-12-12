@@ -74,6 +74,16 @@ What I care about: software architecture, performance, clean and tested code, an
 
 🎮 When I'm not coding, I'm playing. That's often how my projects start: **JGL** to play old Java phone games again on 3DS, **Hurbex** to launch all my PC games from one place.
 
+<h2>right_now</h2>
+
+<p align="center"><samp>🎧 What I'm listening to on Spotify right now:</samp></p>
+
+<p align="center">
+  <a href="https://open.spotify.com/user/31phbxek7g3dzu4lu3x2ro4xv52y">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31phbxek7g3dzu4lu3x2ro4xv52y&cover_image=true&theme=default&show_offline=false&background_color=07090d&interchange=false&profanity=false&hide_remaster=false&bar_color=8a97a6&bar_color_cover=false" width="420" alt="Spotify now playing" />
+  </a>
+</p>
+
 <h2>philosophy</h2>
 
 > Understand before coding.  

@@ -74,6 +74,16 @@ Ce qui m'intéresse : l'architecture logicielle, la performance, un code propre 
 
 🎮 Quand je ne code pas, je joue. C'est souvent comme ça que naissent mes projets : **JGL** pour rejouer aux jeux Java de téléphone sur 3DS, **Hurbex** pour lancer tous mes jeux PC depuis un seul endroit.
 
+<h2>en_ce_moment</h2>
+
+<p align="center"><samp>🎧 Ce que j'écoute en ce moment sur Spotify :</samp></p>
+
+<p align="center">
+  <a href="https://open.spotify.com/user/31phbxek7g3dzu4lu3x2ro4xv52y">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31phbxek7g3dzu4lu3x2ro4xv52y&cover_image=true&theme=default&show_offline=false&background_color=07090d&interchange=false&profanity=false&hide_remaster=false&bar_color=8a97a6&bar_color_cover=false" width="420" alt="Musique Spotify en cours" />
+  </a>
+</p>
+
 <h2>philosophie</h2>
 
 > Comprendre avant de coder.  
