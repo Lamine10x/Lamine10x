@@ -14,7 +14,7 @@ text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:16px}
 <g>
 <text class="l" style="animation-delay:.2s" x="24" y="68"><tspan class="p">$</tspan><tspan class="v"> whoami</tspan></text>
 <text class="l" style="animation-delay:.7s" x="24" y="96"><tspan class="k">name     </tspan><tspan class="d">: </tspan><tspan class="v">Lamine Touré</tspan></text>
-<text class="l" style="animation-delay:.9s" x="24" y="120"><tspan class="k">alias    </tspan><tspan class="d">: </tspan><tspan class="v">Lamine10x</tspan></text>
+<text class="l" style="animation-delay:.9s" x="24" y="120"><tspan class="k">alias    </tspan><tspan class="d">: </tspan><tspan class="v">Lamine_10x</tspan></text>
 <text class="l" style="animation-delay:1.1s" x="24" y="144"><tspan class="k">role     </tspan><tspan class="d">: </tspan><tspan class="v">Développeur logiciel · étudiant L3 Génie Logiciel</tspan></text>
 <text class="l" style="animation-delay:1.3s" x="24" y="168"><tspan class="k">focus    </tspan><tspan class="d">: </tspan><tspan class="v">web · mobile · systèmes (C/C++) · Django · Python · · Odoo</tspan></text>
 <text class="l" style="animation-delay:1.5s" x="24" y="192"><tspan class="k">projects </tspan><tspan class="d">: </tspan><tspan class="v">Health-Track (Flutter/Dart) · Hurbex (C++)</tspan></text>

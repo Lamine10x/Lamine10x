@@ -1,8 +1,8 @@
 <h1 align="center">
-  <img src="./name-glitch.svg" height="90" alt="Lamine10x" />
+  <img src="./name-glitch.svg" height="90" alt="Lamine_10x" />
 </h1>
 
-<p align="center"><samp>@lamine10x · développeur logiciel · gamer à mes heures perdues...</samp></p>
+<p align="center"><samp>Lamine_10x · développeur logiciel · gamer à mes heures perdues...</samp></p>
 
 <p align="center"><b>Français</b> · <a href="https://github.com/Lamine10x/Lamine10x/blob/main/README.en.md">English</a></p>
 
