@@ -2,7 +2,7 @@
   <img src="./name-glitch.svg" height="90" alt="Lamine10x" />
 </h1>
 
-<p align="center"><samp>@lamine10x · software developer · part-time gamer</samp></p>
+<p align="center"><samp>@lamine10x · software developer · gamer in my spare time...</samp></p>
 
 <p align="center"><a href="https://github.com/Lamine10x">Français</a> · <b>English</b></p>
 

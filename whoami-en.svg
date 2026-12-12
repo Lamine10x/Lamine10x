@@ -9,18 +9,18 @@ text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:16px}
 <rect x="1" y="1" width="858" height="328" rx="10" fill="#07090d" stroke="#222b36"/>
 <rect x="1" y="1" width="858" height="34" rx="10" fill="#10151c"/><rect x="1" y="24" width="858" height="11" fill="#10151c"/>
 <circle cx="24" cy="18" r="6" fill="#3b4a5c"/><circle cx="44" cy="18" r="6" fill="#3b4a5c"/><circle cx="64" cy="18" r="6" fill="#3b4a5c"/>
-<text x="430" y="23" text-anchor="middle" class="k" style="font-size:13px">lamine@batcave: ~</text>
+<text x="430" y="23" text-anchor="middle" class="k" style="font-size:13px">lamine_10x@quarters: ~</text>
 <path d="M800 22 c2 0 3-3 3-4 c1 2 2 3 5 2 c3 0 6 2 9 5 c-3 0-4 1-5 3 c-1-2-3-2-4 0 c-1-1-2-1-3 1 c-1-2-2-2-3-1 c-1-2-3-2-4 0 c-1-2-2-3-5-3 c3-3 6-5 9-5 c3 1 4 0 5-2 c0 1 1 4 3 4z" fill="#5f6e80" transform="translate(-60 -2)"/>
 <g>
 <text class="l" style="animation-delay:.2s" x="24" y="68"><tspan class="p">$</tspan><tspan class="v"> whoami</tspan></text>
 <text class="l" style="animation-delay:.7s" x="24" y="96"><tspan class="k">name     </tspan><tspan class="d">: </tspan><tspan class="v">Lamine Touré</tspan></text>
 <text class="l" style="animation-delay:.9s" x="24" y="120"><tspan class="k">alias    </tspan><tspan class="d">: </tspan><tspan class="v">Lamine10x</tspan></text>
 <text class="l" style="animation-delay:1.1s" x="24" y="144"><tspan class="k">role     </tspan><tspan class="d">: </tspan><tspan class="v">Software developer · Software Engineering student</tspan></text>
-<text class="l" style="animation-delay:1.3s" x="24" y="168"><tspan class="k">focus    </tspan><tspan class="d">: </tspan><tspan class="v">web · mobile · systems (C/C++) · Odoo</tspan></text>
-<text class="l" style="animation-delay:1.5s" x="24" y="192"><tspan class="k">projects </tspan><tspan class="d">: </tspan><tspan class="v">JGL (Java VM in C) · Hurbex (C++)</tspan></text>
-<text class="l" style="animation-delay:1.7s" x="24" y="216"><tspan class="k">hobby    </tspan><tspan class="d">: </tspan><tspan class="v">part-time gamer</tspan></text>
+<text class="l" style="animation-delay:1.3s" x="24" y="168"><tspan class="k">focus    </tspan><tspan class="d">: </tspan><tspan class="v">web · mobile · systems (C/C++) · Django · Python · Odoo</tspan></text>
+<text class="l" style="animation-delay:1.5s" x="24" y="192"><tspan class="k">projects </tspan><tspan class="d">: </tspan><tspan class="v">Health-Track (Flutter/Dart) · Hurbex (C++)</tspan></text>
+<text class="l" style="animation-delay:1.7s" x="24" y="216"><tspan class="k">hobby    </tspan><tspan class="d">: </tspan><tspan class="v">gamer in my spare time</tspan></text>
 <text class="l" style="animation-delay:2.3s" x="24" y="256"><tspan class="p">$</tspan><tspan class="v"> cat motto.txt</tspan></text>
-<text class="l" style="animation-delay:2.8s" x="24" y="284"><tspan class="v">"It's not who I am underneath, but what I code that defines me."</tspan></text>
+<text class="l" style="animation-delay:2.8s" x="24" y="284"><tspan class="v">"Anyway, let's code, play or move..."</tspan></text>
 <text class="l" style="animation-delay:3.2s" x="24" y="312"><tspan class="p">$</tspan><tspan class="v cur"> _</tspan></text>
 </g>
 </svg>
