@@ -16,8 +16,8 @@
 
 <p align="center">
   <a href="https://github.com/Lamine10x"><img src="https://img.shields.io/badge/GitHub-Lamine10x-0b1119?style=for-the-badge&logo=github&logoColor=E6EBF0" alt="GitHub" /></a>
-  <a href="https://github.com/Lamine10x/JGL"><img src="https://img.shields.io/badge/Project-JGL-0b1119?style=for-the-badge&logo=nintendo3ds&logoColor=E6EBF0" alt="JGL" /></a>
-  <a href="https://github.com/Lamine10x/Hurbex_Launcher"><img src="https://img.shields.io/badge/Project-Hurbex-0b1119?style=for-the-badge&logo=windows&logoColor=E6EBF0" alt="Hurbex" /></a>
+  <a href="https://github.com/Lamine10x/Health-Track"><img src="https://img.shields.io/badge/Project-Health--Track-0b1119?style=for-the-badge&logo=flutter&logoColor=E6EBF0" alt="Health-Track" /></a>
+  <a href="https://github.com/Lamine10x/SIRA"><img src="https://img.shields.io/badge/Project-SIRA-0b1119?style=for-the-badge&logo=flutter&logoColor=E6EBF0" alt="SIRA" /></a>
 </p>
 
 ---
@@ -55,6 +55,8 @@ What I care about: software architecture, performance, clean and tested code, an
 
 | Project | Mission |
 |---|---|
+| [**Health-Track**](https://github.com/Lamine10x/Health-Track) | Sport & health mobile app: vital signs, sleep tracking, workouts and medical appointments. Flutter. |
+| [**SIRA B2B**](https://github.com/Lamine10x/SIRA) | B2B app prototype for cross-border trade in West Africa: freight tracking, carriers, escrow payments. Flutter, Riverpod, go_router. |
 | [**JGL - Java Games Launcher**](https://github.com/Lamine10x/JGL) | Java virtual machine written in C for the Nintendo 3DS: bytecode interpreter, garbage collector, threads, graphics and audio, animated interface. Open source. |
 | [**Hurbex Launcher**](https://github.com/Lamine10x/Hurbex_Launcher) | Windows application in C++: finds Steam, Epic, GOG, Battle.net, Xbox… games and launches them without their stores, with playtime tracking and save protection. Open source. |
 | [**Barbershop**](https://github.com/Lamine10x/Barbershop_Angular) | Barbershop management: appointments, loyalty program, cash register, receipts. Angular with server-side rendering. |

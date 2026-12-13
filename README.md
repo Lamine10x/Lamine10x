@@ -16,8 +16,8 @@
 
 <p align="center">
   <a href="https://github.com/Lamine10x"><img src="https://img.shields.io/badge/GitHub-Lamine10x-0b1119?style=for-the-badge&logo=github&logoColor=E6EBF0" alt="GitHub" /></a>
-  <a href="https://github.com/Lamine10x/JGL"><img src="https://img.shields.io/badge/Projet-JGL-0b1119?style=for-the-badge&logo=nintendo3ds&logoColor=E6EBF0" alt="JGL" /></a>
-  <a href="https://github.com/Lamine10x/Hurbex_Launcher"><img src="https://img.shields.io/badge/Projet-Hurbex-0b1119?style=for-the-badge&logo=windows&logoColor=E6EBF0" alt="Hurbex" /></a>
+  <a href="https://github.com/Lamine10x/Health-Track"><img src="https://img.shields.io/badge/Projet-Health--Track-0b1119?style=for-the-badge&logo=flutter&logoColor=E6EBF0" alt="Health-Track" /></a>
+  <a href="https://github.com/Lamine10x/SIRA"><img src="https://img.shields.io/badge/Projet-SIRA-0b1119?style=for-the-badge&logo=flutter&logoColor=E6EBF0" alt="SIRA" /></a>
 </p>
 
 ---
@@ -55,6 +55,8 @@ Ce qui m'intéresse : l'architecture logicielle, la performance, un code propre 
 
 | Projet | Mission |
 |---|---|
+| [**Health-Track**](https://github.com/Lamine10x/Health-Track) | Application mobile sport et santé : constantes vitales, suivi du sommeil, entraînements et agenda médical. Flutter. |
+| [**SIRA B2B**](https://github.com/Lamine10x/SIRA) | Prototype d'application B2B pour le commerce transfrontalier en Afrique de l'Ouest : suivi du fret, transporteurs, paiement séquestre. Flutter, Riverpod, go_router. |
 | [**JGL - Java Games Launcher**](https://github.com/Lamine10x/JGL) | Machine virtuelle Java écrite en C pour Nintendo 3DS : interpréteur de bytecode, ramasse-miettes, threads, rendu et audio, interface animée. Open source. |
 | [**Hurbex Launcher**](https://github.com/Lamine10x/Hurbex_Launcher) | Application Windows en C++ : détecte les jeux Steam, Epic, GOG, Battle.net, Xbox… et les lance sans leurs boutiques, avec suivi du temps de jeu et protection des sauvegardes. Open source. |
 | [**Barbershop**](https://github.com/Lamine10x/Barbershop_Angular) | Gestion de salon de coiffure : rendez-vous, fidélité, caisse, reçus. Angular avec rendu côté serveur. |
